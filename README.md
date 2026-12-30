@@ -1,4 +1,4 @@
-<div align="center">
+<div>
   <img src="assets/okitelogo.png" width="160" alt="Okite logo">
 
   <h1>Okite</h1>
