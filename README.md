@@ -1,5 +1,10 @@
-# Okite
-**A simple Wake-on-LAN client for Android.**
+<div align="center">
+  <img src="assets/okitelogo.png" width="160" alt="Okite logo">
+
+  <h1>Okite</h1>
+  <p>A simple Wake-on-LAN client for Android.</p>
+</div>
+
 Okite (起きて) — Japanese for "Wake up!"
 
 Okite is a lightweight Android application that allows you to wake up your computers and other network devices remotely using Wake-on-LAN (WoL).
